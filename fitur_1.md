@@ -1,0 +1,1 @@
+ini adalah fitur1, yang mana didefine dengan GitFlow
